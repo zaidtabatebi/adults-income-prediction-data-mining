@@ -1,0 +1,27 @@
+Dataset Describation 
+
+Adult Income Dataset 
+
+The adult income data sets studies wether a person earns more or less than $50,000 per year 
+with over 48,842 instances and 14 features with one income label and the features are:
+
+Numerical:
+
+Age: age of the individual
+Fnlwgt: final wait which represent the number of people in the instance represented in the whole population
+Education-num: education level range from 1 to 16
+Capital-gain: continuous value in USD 
+Capital-loss: continuous value in USD 
+hours-per-week: hours work per week
+
+Categorical:
+Workclass: which is the employment type
+education: level of Education
+Marital-status: which describe the martial status
+Occupation: type of job
+Relationship: relationship to household head
+Race: race of the individual
+Gender
+
+The label in dataset:
+Income: binary label with two possible values >50K, <=50K
